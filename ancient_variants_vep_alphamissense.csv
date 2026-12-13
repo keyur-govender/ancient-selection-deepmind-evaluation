@@ -1,0 +1,30 @@
+rsid,chrom_grch38,pos_grch38,ref_grch38,target_alt,grch38_ref_state,scored_direction,vep_aa_change,aa_or_region,gene_symbol,am_score,am_class,gnomad_af,variant_class,selection_group,adaptive_trait
+rs1426654,chr15,48134287,A,G,derived,derived->ancestral,T/A@111,p.Ala111Thr,SLC24A5,0.027,likely_benign,0.2985,missense,adaptive_benign,West Eurasian & Steppe skin pigmentation sweep
+rs16891982,chr5,33951588,C,G,ancestral,ancestral->derived,L/F@374,p.Leu374Phe,SLC45A2,0.568,likely_pathogenic,0.6378,missense,adaptive_benign,European pigmentation selective sweep
+rs3827760,chr2,108897145,A,G,ancestral,ancestral->derived,V/A@370,p.Val370Ala,EDAR,0.6212,likely_pathogenic,0.0698,missense,adaptive_benign,East Asian & Native American ectodermal sweep
+rs1229984,chr4,99318162,T,C,derived,derived->ancestral,H/R@48,p.Arg48His,ADH1B,0.2381,likely_benign,0.9398,missense,adaptive_benign,Neolithic alcohol metabolism sweep
+rs5743618,chr4,38797027,C,A,derived,derived->ancestral,S/I@602,p.Ile602Ser,TLR1,0.0563,likely_benign,0.523,missense,adaptive_benign,Eurasian innate immune signaling adaptation
+rs4833095,chr4,38798089,T,C,derived,derived->ancestral,N/S@248,p.Ser248Asn,TLR1,0.0737,likely_benign,0.4363,missense,adaptive_benign,Pathogen-driven innate immunity sweep
+rs1042602,chr11,89178528,C,A,ancestral,ancestral->derived,S/Y@192,p.Ser192Tyr,TYR,0.1346,likely_benign,0.2419,missense,adaptive_benign,West Eurasian pigmentation adaptation
+rs1126809,chr11,89284793,G,A,ancestral,ancestral->derived,R/Q@402,p.Arg402Gln,TYR,0.1427,likely_benign,0.1771,missense,adaptive_benign,European pigmentation variation
+rs1800414,chr15,27951891,T,C,ancestral,ancestral->derived,H/R@615,p.His615Arg,OCA2,0.3106,likely_benign,0.02081,missense,adaptive_benign,East Asian pigmentation sweep
+rs1805007,chr16,89919709,C,T,ancestral,ancestral->derived,R/C@151,p.Arg151Cys,MC1R,0.1925,likely_benign,0.04624,missense,adaptive_benign,European UV & pigmentation adaptation
+rs2228479,chr16,89919532,G,A,ancestral,ancestral->derived,V/M@92,p.Val92Met,MC1R,0.1201,likely_benign,0.06636,missense,adaptive_benign,Eurasian pigmentation variation
+rs2228570,chr12,47879112,A,G,ancestral,ancestral->derived,M/T@1,p.Met1Thr (FokI),VDR,,,0.6621,missense,adaptive_benign,Vitamin D receptor latitude adaptation
+rs3184504,chr12,111446804,T,C,derived,derived->ancestral,W/R@262,p.Arg262Trp,SH2B3,0.0484,likely_benign,0.6763,missense,adaptive_benign,European bacterial/pathogen immune selection
+rs671,chr12,111803962,G,A,ancestral,ancestral->derived,E/K@504,p.Glu504Lys,ALDH2,0.8864,likely_pathogenic,0.00784,missense,adaptive_tradeoff,East Asian acetaldehyde metabolism & pathogen defense
+rs334,chr11,5227002,T,A,ancestral,ancestral->derived,E/V@7,p.Glu7Val (HbS),HBB,0.2229,likely_benign,0.01272,missense,adaptive_tradeoff,Malaria resistance vs sickle cell disease
+rs1050828,chrX,154536002,C,T,ancestral,ancestral->derived,V/M@68,p.Val68Met (A-),G6PD,0.4927,ambiguous,0.03349,missense,adaptive_tradeoff,Malaria resistance vs G6PD deficiency
+rs73885319,chr22,36265860,A,G,ancestral,ancestral->derived,S/G@342,p.Ser342Gly (G1),APOL1,0.0734,likely_benign,0.0624,missense,adaptive_tradeoff,Trypanosoma resistance vs renal risk
+rs34536443,chr19,10352442,G,C,ancestral,ancestral->derived,P/A@1104,p.Pro1104Ala,TYK2,0.8292,likely_pathogenic,0.02783,missense,adaptive_tradeoff,Bronze Age European TB selection vs autoimmunity
+rs1800562,chr6,26092913,G,A,ancestral,ancestral->derived,C/Y@282,p.Cys282Tyr,HFE,0.9585,likely_pathogenic,0.03729,missense,adaptive_tradeoff,Steppe/European iron absorption vs hemochromatosis
+rs1799945,chr6,26090951,C,G,ancestral,ancestral->derived,H/D@63,p.His63Asp,HFE,0.455,ambiguous,0.1015,missense,adaptive_tradeoff,European iron metabolism variation
+rs4988235,chr2,135851076,G,A,ancestral,ancestral->derived,,MCM6 intron 13 enhancer,MCM6,,,0.3968,regulatory,adaptive_regulatory,European & Steppe lactase persistence
+rs145946881,chr2,135851176,C,G,ancestral,ancestral->derived,,MCM6 intron 13 enhancer,MCM6,,,0.0001576,regulatory,adaptive_regulatory,East African convergent lactase persistence
+rs41380347,chr2,135851081,A,C,ancestral,ancestral->derived,,MCM6 intron 13 enhancer,MCM6,,,0.0005974,regulatory,adaptive_regulatory,Middle Eastern/East African lactase persistence
+rs12913832,chr15,28120472,A,G,ancestral,ancestral->derived,,HERC2 intron 86 enhancer,HERC2,,,0.4865,regulatory,adaptive_regulatory,European eye/skin pigmentation regulation
+rs2814778,chr1,159204893,T,C,ancestral,ancestral->derived,,ACKR1 GATA1 promoter,ACKR1,,,0.2383,regulatory,adaptive_regulatory,Duffy-null P. vivax malaria resistance
+rs174546,chr11,61802358,C,T,derived,derived->ancestral,,FADS1 cis-eQTL,FADS1,,,0.2874,regulatory,adaptive_regulatory,Holocene agricultural fatty acid sweep
+rs174570,chr11,61829740,C,T,ancestral,ancestral->derived,,FADS2 intronic regulatory,FADS2,,,0.1538,regulatory,adaptive_regulatory,Arctic & Eurasian lipid diet adaptation
+rs12821256,chr12,88934558,T,C,ancestral,ancestral->derived,,KITLG upstream enhancer,KITLG,,,0.06848,regulatory,adaptive_regulatory,Northern European hair pigmentation enhancer
+rs12896399,chr14,92307319,G,T,ancestral,ancestral->derived,,SLC24A4 upstream regulatory,SLC24A4,,,0.3181,regulatory,adaptive_regulatory,West Eurasian pigmentation regulatory shift
